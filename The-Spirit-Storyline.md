@@ -5,7 +5,15 @@ Therefore, The Spirit comes to fill a gap in the local communication. It will to
 Definition of the Spirit of the Place
 The Spirit 
 
-Characteristics of
+Characteristics / Functions
+* Aggregator of local feeds: TFL - D&G - Gastronomic - Cultural - Social Information
+* Accesibility to non tech audience
+* Accesibility to audio-visual-touch audience
+* Reduces the social and built environment barriers to socialize
+* A local solution to promote inter neighbors communication and networking
+* Phisical representation at homes with device
+* Phisical reprsentation at public/shared/communal space [Boards]
+ 
 
 
 ## Story I
@@ -22,10 +30,23 @@ Do you wan't to send and invitiation to them? and book for 3?
 
 
 ## Story II
-As 
+Socializaing with neighbors is not as easy as we might think of. Although, more than 50% of surveyed people for this project claimed they wish they had more interaction with their neighbours and more than 70% are willing to do some activities with them, local (neighbourhod) interactions are low. 
+We work, have family, some extra activities and to be honest there is little time adding another interaction to our lives. But, wouldnt be nice if we could hang out with the closest humans that surrand us? Wouldnt be nice, at least to know them, give them a little help, or in case you need something just walk a couple of steps to get some tasks done?
+Besides time, physical barries contribute to keep a minimun interaction between all. Walls, doors, alleys, are lacking of soul and do not invite the public to use these spaces.
+Moreover, and most probably the most important barrier is invisible; social. Is not easy to engage strangers, to start a conversation over nothing. We forgot how to make new friends.
 
+The Spirit of the Place, 
 
 ## Story III
+We go traditional -> we start by stating our definition of Isolation
+We say that there is potential for aour idea to became a solution based in our small marketing survey
+We state the main functions:
+* As it will be holding of neighbors it can potentially stablish potential mathces and suggest common activities
+to incentivate social activiteis
+* Aggregate information
+* Keep infomration about events and the built environment
+* Contribute to reduce social friction between neighbour
+* 
 
 ## Stroy IV
 
